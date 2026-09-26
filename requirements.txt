@@ -1,0 +1,7 @@
+streamlit
+python-docx
+pypdf
+python-pptx
+Pillow
+pytesseract
+faster-whisper
