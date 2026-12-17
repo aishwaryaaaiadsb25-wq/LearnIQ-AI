@@ -409,9 +409,9 @@ for k,v in defaults.items():
         st.session_state[k]=v
 
 
-# =========================================================
+# ====================
 # BASIC HELPERS
-# =========================================================
+# ===================
 def clean_text(text):
     return re.sub(r"\s+"," ",text or "").strip()
 
@@ -648,7 +648,7 @@ def tutor_answer(prompt, context):
 
     ss=sentences(context)
 
-    # Follow-up concept references stay inside the current page/slide.
+    # Follow-up concept references stay inside the current page.
     if "first concept" in q and ss:
         context=" ".join(ss[:2])
         ss=sentences(context)
