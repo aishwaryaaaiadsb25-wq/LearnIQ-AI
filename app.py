@@ -51,7 +51,7 @@ st.set_page_config(
 )
 
 
-# =========================================================
+# =========================
 # AUTHENTICATION + PER-USER PERSISTENCE
 # ==========================
 DB_FILE = "learniq_users.db"
